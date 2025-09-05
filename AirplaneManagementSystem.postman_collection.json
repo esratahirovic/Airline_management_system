@@ -1,0 +1,319 @@
+{
+	"info": {
+		"_postman_id": "f0089a07-0512-47cc-8bd2-19a4b3fe2d38",
+		"name": "AirplaneManagementSystem",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24532756"
+	},
+	"item": [
+		{
+			"name": "Airplanes",
+			"item": [
+				{
+					"name": "ListAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{airplane}}",
+							"host": [
+								"{{airplane}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{airplane}}",
+							"host": [
+								"{{airplane}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetFlightByAirplane",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{airplane}}/{id}/flights",
+							"host": [
+								"{{airplane}}"
+							],
+							"path": [
+								"{id}",
+								"flights"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddAirplane",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"tail_number\": \"TC-ART\",\n    \"model\": \"Boeing 777\",\n    \"capacity\": 390,\n    \"production_year\": 2020,\n    \"status\": false\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{airplane}}",
+							"host": [
+								"{{airplane}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UpdateById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{airplane}}/{id}",
+							"host": [
+								"{{airplane}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DelById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{airplane}}/{id}",
+							"host": [
+								"{{airplane}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Flights",
+			"item": [
+				{
+					"name": "UpdateById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}/{id}",
+							"host": [
+								"{{flight}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetById",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}/{id}",
+							"host": [
+								"{{flight}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetReservationByFlight",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}13/reservations/",
+							"host": [
+								"{{flight}}13"
+							],
+							"path": [
+								"reservations",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddFlight",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}",
+							"host": [
+								"{{flight}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ListAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}",
+							"host": [
+								"{{flight}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DelById",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{flight}}/{id}",
+							"host": [
+								"{{flight}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Reservations",
+			"item": [
+				{
+					"name": "GetById",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{reservation}}/{id}",
+							"host": [
+								"{{reservation}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ListAll",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{reservation}}",
+							"host": [
+								"{{reservation}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "AddReservation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "{{reservation}}",
+							"host": [
+								"{{reservation}}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UpdateById",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "{{reservation}}/{id}",
+							"host": [
+								"{{reservation}}"
+							],
+							"path": [
+								"{id}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
